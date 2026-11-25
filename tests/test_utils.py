@@ -275,6 +275,7 @@ def test_utils_bec_message_signal():
                 "signal_metadata": {},
                 "correlation_group": None,
                 "use_alias": False,
+                "aliases": None,
                 "transports": None,
             },
         }
@@ -521,6 +522,7 @@ def test_utils_dynamic_signal():
                 "signal_metadata": {"max_size": 10},
                 "correlation_group": None,
                 "use_alias": False,
+                "aliases": None,
                 "transports": None,
             },
         }
@@ -729,6 +731,7 @@ def test_utils_file_event_signal():
                 "signal_metadata": {},
                 "correlation_group": None,
                 "use_alias": False,
+                "aliases": None,
                 "transports": None,
             },
         }
@@ -783,6 +786,7 @@ def test_utils_preview_1d_signal():
                 "signal_metadata": {"num_rotation_90": 0, "transpose": False},
                 "correlation_group": None,
                 "use_alias": False,
+                "aliases": None,
                 "transports": None,
             },
         }
@@ -848,6 +852,7 @@ def test_utils_preview_2d_signal():
                 "signal_metadata": {"num_rotation_90": 0, "transpose": False},
                 "correlation_group": None,
                 "use_alias": False,
+                "aliases": None,
                 "transports": None,
             },
         }
@@ -951,6 +956,7 @@ def test_utils_progress_signal():
                 "signal_metadata": {},
                 "correlation_group": None,
                 "use_alias": False,
+                "aliases": None,
                 "transports": None,
             },
         }
