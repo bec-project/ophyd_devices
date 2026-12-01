@@ -1,6 +1,27 @@
 # CHANGELOG
 
 
+## v1.55.0 (2026-12-01)
+
+### Build System
+
+- **deps**: Require BEC 4.13.0 or newer
+  ([`c14e4d0`](https://github.com/bec-project/ophyd_devices/commit/c14e4d068fdfe09c2aa4cd4b69f9f0ba416ba56f))
+
+### Documentation
+
+- Update device list
+  ([`27ce1d1`](https://github.com/bec-project/ophyd_devices/commit/27ce1d105b8f3f7a573bb4ba6ec2ade9486fb991))
+
+### Features
+
+- **signals**: Configure async signal aliases
+  ([`9e24251`](https://github.com/bec-project/ophyd_devices/commit/9e24251dab67f00430bf55f69459b3f58f3891d8))
+
+- **sim**: Add async monitor readback alias toggle
+  ([`22f15e5`](https://github.com/bec-project/ophyd_devices/commit/22f15e50f8f135c9663d753a47c1fdd7cc47641b))
+
+
 ## v1.54.0 (2026-11-20)
 
 ### Build System
