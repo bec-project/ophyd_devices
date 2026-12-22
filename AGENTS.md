@@ -226,7 +226,7 @@ loaded; otherwise a running session may use stale code.
 
 ## Style And Change Hygiene
 
-- Use Python 3.11-compatible syntax, four-space indentation, and a 100-character line limit.
+- Use Python 3.12-compatible syntax, four-space indentation, and a 100-character line limit.
 - Use f-strings and `pathlib`.
 - Type-annotate new public functions and methods; document public APIs.
 - Follow existing naming and docstring conventions.
@@ -235,7 +235,8 @@ loaded; otherwise a running session may use stale code.
 
 ## Development Environment
 
-Use an existing suitable environment when available. To create one, use Python 3.11 or newer:
+Use an existing suitable environment when available. To create one, use Python 3.13 (3.12 is the
+minimum):
 
 ```bash
 python -m venv .venv
